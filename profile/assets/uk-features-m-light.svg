@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="590" viewBox="0 0 360 590" role="img" aria-label="Що робить Snotax: вітрини, оформлення замовлення та керування магазином.">
+  <title>Що робить Snotax: вітрини, оформлення замовлення та керування магазином.</title>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #5d5d66; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="359" height="589" rx="16" fill="#f6f5f2" stroke="#dcdad4"/>
+
+  <text x="24" y="36" class="kicker">ЩО РОБИТЬ SNOTAX</text>
+  <g>
+    <rect x="24" y="56" width="312" height="174" rx="12" fill="#ffffff" stroke="#dcdad4"/>
+    <rect x="24" y="56" width="312" height="174" rx="12" fill="none" stroke="#ED7D31" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0;0.05;0.283;0.333;1"/></rect>
+    <rect x="44" y="76" width="40" height="40" rx="10" fill="#ED7D31" fill-opacity=".12"/>
+    <path transform="translate(52,84)" d="M3 9l1.6-5h14.8L21 9M3 9h18M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 12v8h14v-8M10 20v-5h4v5" fill="none" stroke="#ED7D31" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="144" style="font-size:17px;font-weight:700;fill:#16161a">Вітрини</text>
+    <text x="44" y="170" style="font-size:14px;fill:#5d5d66">Магазин, який бачать ваші покупці:</text>
+    <text x="44" y="190" style="font-size:14px;fill:#5d5d66">каталог, сторінки товарів і кошик, що</text>
+    <text x="44" y="210" style="font-size:14px;fill:#5d5d66">просто працює.</text>
+  </g><g>
+    <rect x="24" y="244" width="312" height="154" rx="12" fill="#ffffff" stroke="#dcdad4"/>
+    <rect x="24" y="244" width="312" height="154" rx="12" fill="none" stroke="#ED7D31" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.332;0.383;0.617;0.667;1"/></rect>
+    <rect x="44" y="264" width="40" height="40" rx="10" fill="#ED7D31" fill-opacity=".12"/>
+    <path transform="translate(52,272)" d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM2 10h20M6 15h4" fill="none" stroke="#ED7D31" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="332" style="font-size:17px;font-weight:700;fill:#16161a">Оформлення замовлення</text>
+    <text x="44" y="358" style="font-size:14px;fill:#5d5d66">Від кошика до оплаченого замовлення</text>
+    <text x="44" y="378" style="font-size:14px;fill:#5d5d66">за кілька кроків.</text>
+  </g><g>
+    <rect x="24" y="412" width="312" height="154" rx="12" fill="#ffffff" stroke="#dcdad4"/>
+    <rect x="24" y="412" width="312" height="154" rx="12" fill="none" stroke="#ED7D31" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.666;0.717;0.95;1;1"/></rect>
+    <rect x="44" y="432" width="40" height="40" rx="10" fill="#ED7D31" fill-opacity=".12"/>
+    <path transform="translate(52,440)" d="M4.5 3h4a1.5 1.5 0 0 1 1.5 1.5v4A1.5 1.5 0 0 1 8.5 10h-4A1.5 1.5 0 0 1 3 8.5v-4A1.5 1.5 0 0 1 4.5 3zM15.5 3h4A1.5 1.5 0 0 1 21 4.5v4a1.5 1.5 0 0 1-1.5 1.5h-4A1.5 1.5 0 0 1 14 8.5v-4A1.5 1.5 0 0 1 15.5 3zM4.5 14h4a1.5 1.5 0 0 1 1.5 1.5v4A1.5 1.5 0 0 1 8.5 21h-4A1.5 1.5 0 0 1 3 19.5v-4A1.5 1.5 0 0 1 4.5 14zM15.5 14h4a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-4a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z" fill="none" stroke="#ED7D31" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="500" style="font-size:17px;font-weight:700;fill:#16161a">Керування магазином</text>
+    <text x="44" y="526" style="font-size:14px;fill:#5d5d66">Товари, замовлення й покупці в одній</text>
+    <text x="44" y="546" style="font-size:14px;fill:#5d5d66">адмінці, без зоопарку інструментів.</text>
+  </g>
+</svg>

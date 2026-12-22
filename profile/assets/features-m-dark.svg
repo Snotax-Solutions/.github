@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="550" viewBox="0 0 360 550" role="img" aria-label="What Snotax does: storefronts, checkout and store management.">
+  <title>What Snotax does: storefronts, checkout and store management.</title>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #9c9ba3; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="359" height="549" rx="16" fill="#111114" stroke="#2a2a30"/>
+
+  <text x="24" y="36" class="kicker">WHAT SNOTAX DOES</text>
+  <g>
+    <rect x="24" y="56" width="312" height="154" rx="12" fill="#18181c" stroke="#2a2a30"/>
+    <rect x="24" y="56" width="312" height="154" rx="12" fill="none" stroke="#ED7D31" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0;0.05;0.283;0.333;1"/></rect>
+    <rect x="44" y="76" width="40" height="40" rx="10" fill="#ED7D31" fill-opacity=".12"/>
+    <path transform="translate(52,84)" d="M3 9l1.6-5h14.8L21 9M3 9h18M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 12v8h14v-8M10 20v-5h4v5" fill="none" stroke="#ED7D31" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="144" style="font-size:17px;font-weight:700;fill:#f1f0ec">Storefronts</text>
+    <text x="44" y="170" style="font-size:14px;fill:#9c9ba3">The store your customers see: catalog,</text>
+    <text x="44" y="190" style="font-size:14px;fill:#9c9ba3">product pages and a cart that just works.</text>
+  </g><g>
+    <rect x="24" y="224" width="312" height="134" rx="12" fill="#18181c" stroke="#2a2a30"/>
+    <rect x="24" y="224" width="312" height="134" rx="12" fill="none" stroke="#ED7D31" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.332;0.383;0.617;0.667;1"/></rect>
+    <rect x="44" y="244" width="40" height="40" rx="10" fill="#ED7D31" fill-opacity=".12"/>
+    <path transform="translate(52,252)" d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM2 10h20M6 15h4" fill="none" stroke="#ED7D31" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="312" style="font-size:17px;font-weight:700;fill:#f1f0ec">Checkout</text>
+    <text x="44" y="338" style="font-size:14px;fill:#9c9ba3">From cart to a paid order in a few steps.</text>
+  </g><g>
+    <rect x="24" y="372" width="312" height="154" rx="12" fill="#18181c" stroke="#2a2a30"/>
+    <rect x="24" y="372" width="312" height="154" rx="12" fill="none" stroke="#ED7D31" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.666;0.717;0.95;1;1"/></rect>
+    <rect x="44" y="392" width="40" height="40" rx="10" fill="#ED7D31" fill-opacity=".12"/>
+    <path transform="translate(52,400)" d="M4.5 3h4a1.5 1.5 0 0 1 1.5 1.5v4A1.5 1.5 0 0 1 8.5 10h-4A1.5 1.5 0 0 1 3 8.5v-4A1.5 1.5 0 0 1 4.5 3zM15.5 3h4A1.5 1.5 0 0 1 21 4.5v4a1.5 1.5 0 0 1-1.5 1.5h-4A1.5 1.5 0 0 1 14 8.5v-4A1.5 1.5 0 0 1 15.5 3zM4.5 14h4a1.5 1.5 0 0 1 1.5 1.5v4A1.5 1.5 0 0 1 8.5 21h-4A1.5 1.5 0 0 1 3 19.5v-4A1.5 1.5 0 0 1 4.5 14zM15.5 14h4a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-4a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z" fill="none" stroke="#ED7D31" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="460" style="font-size:17px;font-weight:700;fill:#f1f0ec">Store management</text>
+    <text x="44" y="486" style="font-size:14px;fill:#9c9ba3">Products, orders and customers in one</text>
+    <text x="44" y="506" style="font-size:14px;fill:#9c9ba3">admin, without juggling tools.</text>
+  </g>
+</svg>
