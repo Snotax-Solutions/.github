@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Snotax isn't open yet. Write to info@snotax.com if you want to hear when it opens.">
+  <title>Snotax isn't open yet. Write to info@snotax.com if you want to hear when it opens.</title>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #9c9ba3; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="189" rx="16" fill="#111114" stroke="#2a2a30"/>
+
+  <circle cx="32" cy="36" r="4" fill="#ED7D31" class="pulse"/>
+  <text x="44" y="40" class="kicker" style="fill:#ED7D31">LAUNCHING SOON</text>
+  <text x="28" y="76" style="font-size:24px;font-weight:800;fill:#f1f0ec">Snotax isn't open yet.</text>
+  <text x="28" y="106" style="font-size:15px;fill:#9c9ba3">We're building it right now. Write to us if you want to hear when it opens.</text>
+  <text x="28" y="140" class="mono" style="font-size:13.5px;fill:#f1f0ec"><tspan style="fill:#ED7D31">→</tspan> info@snotax.com</text>
+  <g transform="translate(760,63)">
+    <rect x="0" y="8" width="64" height="46" rx="8" fill="#18181c" stroke="#f1f0ec" stroke-width="2"/>
+    <path d="M3 12l29 21 29-21" fill="none" stroke="#f1f0ec" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="60" cy="10" r="9" fill="#ED7D31">
+      <animate attributeName="r" dur="2.4s" repeatCount="indefinite" values="9;9;11;9;9" keyTimes="0;0.4;0.5;0.6;1"/>
+    </circle>
+    <circle cx="60" cy="10" r="9" fill="none" stroke="#ED7D31" stroke-width="2">
+      <animate attributeName="r" dur="2.4s" repeatCount="indefinite" values="9;20" keyTimes="0;1"/>
+      <animate attributeName="opacity" dur="2.4s" repeatCount="indefinite" values=".7;0" keyTimes="0;1"/>
+    </circle>
+  </g>
+</svg>

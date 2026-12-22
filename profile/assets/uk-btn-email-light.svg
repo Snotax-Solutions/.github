@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="56" viewBox="-6 -6 186 56" role="img" aria-label="Написати нам">
+  <title>Написати нам</title>
+  <rect x="1" y="1" width="172" height="42" rx="10" fill="#ffffff" stroke="#dcdad4"/>
+  <g transform="translate(18,13)" fill="none" stroke="#16161a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="3.5" width="15" height="11" rx="2"/><path d="M2.5 5l6.5 5 6.5-5"/></g>
+  <text x="46" y="28" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;font-weight:700;fill:#16161a">Написати нам</text>
+</svg>
