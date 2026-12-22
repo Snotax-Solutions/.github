@@ -1,0 +1,4 @@
+# Генератор профілю — службовий скрипт, а не код Snotax: не рахувати його в мовах org («Top languages»).
+profile/src/** linguist-detectable=false
+# Картки й README будує profile/src/build.mjs — у PR згортати їхній diff.
+profile/assets/** linguist-generated=true
